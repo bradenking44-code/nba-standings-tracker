@@ -1,10 +1,10 @@
-## NBA standings snapshot — 2026-11-29
+## NBA standings snapshot — 2026-11-30
 
 Daily standings are archived as one row per team. Changes are ranked by absolute change in win percentage in percentage points from the previous successful snapshot; ties use point-differential change, then team ID.
 
 **Teams captured:** 30
 
-Compared with **2026-11-28**:
+Compared with **2026-11-29**:
 
 **Appeared:** none
 **Disappeared:** none
@@ -13,10 +13,10 @@ Compared with **2026-11-28**:
 
 | Team | Previous record | Current record | Win% change (pp) | Previous point diff | Current point diff |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Milwaukee Bucks | 2-18 | 3-18 | +4.30 | -11.3 | -10.4 |
-| Brooklyn Nets | 4-14 | 5-14 | +4.10 | -9.0 | -8.4 |
-| Philadelphia 76ers | 16-4 | 16-5 | -3.80 | +3.1 | +1.2 |
-| Chicago Bulls | 6-12 | 7-12 | +3.50 | -6.2 | -5.8 |
-| Orlando Magic | 7-10 | 8-10 | +3.20 | -5.0 | -3.3 |
+| Utah Jazz | 3-17 | 4-17 | +4.00 | -7.8 | -7.1 |
+| Denver Nuggets | 11-6 | 11-7 | -3.60 | +1.2 | +0.4 |
+| Memphis Grizzlies | 15-5 | 15-6 | -3.60 | +9.2 | +8.4 |
+| Detroit Pistons | 12-6 | 12-7 | -3.50 | +6.1 | +5.4 |
+| New York Knicks | 12-7 | 12-8 | -3.20 | +6.0 | +4.5 |
 
-**Previous successful snapshot:** 2026-11-28
+**Previous successful snapshot:** 2026-11-29
