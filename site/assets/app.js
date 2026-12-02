@@ -170,9 +170,23 @@ function renderToday() {
   setText("metric-differential", bestDiff ? signed(bestDiff.point_diff_pg) : "—");
   setText("metric-diff-team", bestDiff?.item ?? "—");
   setText("metric-days", String(appState.status.days_with_success ?? 0));
-  setText("metric-run-status", `${appState.status.new_today ?? 0} new · ${appState.status.gone_today ?? 0} disappeared`);
+  setText("metric-run-status", "Successful standings snapshots");
   setText("successful-days", String(appState.status.days_with_success ?? 0));
-  setText("team-changes", `${appState.status.new_today ?? 0} new · ${appState.status.gone_today ?? 0} gone`);
+
+  const previousRanks = new Map(rankedTeams(appState.previous).map(row => [String(row.item_id), row.rank]));
+  const rankMoves = sorted.map(row => {
+    const previousRank = previousRanks.get(String(row.item_id));
+    return previousRank ? { row, places: previousRank - row.rank } : null;
+  }).filter(Boolean);
+  const biggestClimb = rankMoves.filter(move => move.places > 0).sort((a, b) => b.places - a.places)[0];
+  const biggestFall = rankMoves.filter(move => move.places < 0).sort((a, b) => a.places - b.places)[0];
+  const noPreviousSnapshot = !appState.previousDate;
+  setText("biggest-climb", noPreviousSnapshot ? "Waiting for another snapshot" : biggestClimb
+    ? `${teamDisplayName(biggestClimb.row)} · up ${biggestClimb.places} ${biggestClimb.places === 1 ? "place" : "places"}`
+    : "No upward moves");
+  setText("biggest-fall", noPreviousSnapshot ? "Waiting for another snapshot" : biggestFall
+    ? `${teamDisplayName(biggestFall.row)} · down ${Math.abs(biggestFall.places)} ${Math.abs(biggestFall.places) === 1 ? "place" : "places"}`
+    : "No downward moves");
 
   const source = appState.status.sources?.[0];
   const pill = document.getElementById("run-pill");
