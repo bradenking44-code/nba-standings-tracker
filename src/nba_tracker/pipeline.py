@@ -11,7 +11,6 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
-from zoneinfo import ZoneInfo
 
 from .history import build_status, load_snapshots, write_history, write_status
 from .source import SOURCE_ID, SOURCE_NAME, current_season, fetch_raw, parse_standings
@@ -199,7 +198,7 @@ def _save_raw(path: Path, raw: bytes) -> None:
 def run_pipeline(now: datetime | None = None) -> dict[str, object]:
     now = now or datetime.now(timezone.utc)
     now = now.astimezone(timezone.utc)
-    run_date = now.astimezone(ZoneInfo("America/Chicago")).date().isoformat()
+    run_date = now.date().isoformat()
     raw_path = RAW_DIR / run_date / f"{SOURCE_ID}.json.gz"
     # A successful rerun overwrites today's archive. If a retry fails, retain
     # an earlier successful snapshot for this date instead of deleting it.

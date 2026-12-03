@@ -1,5 +1,7 @@
 from nba_tracker.pipeline import make_issue_body
 from nba_tracker.source import parse_standings
+from datetime import datetime, timezone
+import nba_tracker.pipeline as pipeline
 import json
 
 
@@ -54,4 +56,21 @@ def test_failed_source_still_creates_daily_issue_body():
     )
     assert "Source failed" in body
     assert "No raw snapshot was saved" in body
+
+
+def test_pipeline_uses_utc_calendar_date(monkeypatch, tmp_path, payload_factory):
+    data_dir = tmp_path / "data"
+    data_dir.mkdir()
+    monkeypatch.setattr(pipeline, "ROOT", tmp_path)
+    monkeypatch.setattr(pipeline, "RAW_DIR", data_dir / "raw")
+    monkeypatch.setattr(pipeline, "HISTORY_PATH", data_dir / "history.csv")
+    monkeypatch.setattr(pipeline, "STATUS_PATH", data_dir / "status.json")
+    monkeypatch.setattr(pipeline, "ISSUE_PATH", data_dir / "daily_issue.md")
+    monkeypatch.setattr(pipeline, "fetch_raw", lambda season: json.dumps(payload_factory()).encode())
+    monkeypatch.setattr(pipeline, "publish_issue", lambda _run_date, _body: None)
+
+    status = pipeline.run_pipeline(now=datetime(2026, 12, 1, 2, 1, tzinfo=timezone.utc))
+
+    assert (data_dir / "raw" / "2026-12-01" / "espn.json.gz").is_file()
+    assert status["latest_snapshot_date"] == "2026-12-01"
 

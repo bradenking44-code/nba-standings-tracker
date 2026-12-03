@@ -4,7 +4,7 @@ Daily standings are archived as one row per team. Changes are ranked by absolute
 
 **Teams captured:** 30
 
-Compared with **2026-11-30**:
+Compared with **2026-12-01**:
 
 **Appeared:** none
 **Disappeared:** none
@@ -19,4 +19,4 @@ Compared with **2026-11-30**:
 | Los Angeles Lakers | 16-4 | 16-5 | -3.80 | +6.2 | +5.7 |
 | San Antonio Spurs | 17-4 | 17-5 | -3.70 | +11.3 | +10.5 |
 
-**Previous successful snapshot:** 2026-11-30
+**Previous successful snapshot:** 2026-12-01
