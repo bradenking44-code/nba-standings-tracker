@@ -1,11 +1,11 @@
 {
-  "days_with_success": 24,
+  "days_with_success": 25,
   "first_run_date": "2026-11-11",
   "gone_today": 0,
   "items": 30,
-  "latest_snapshot_date": "2026-12-05",
+  "latest_snapshot_date": "2026-12-06",
   "new_today": 0,
-  "run_time": "2026-12-05T04:21:33Z",
+  "run_time": "2026-12-06T03:56:23Z",
   "season": "2026-27",
   "sources": [
     {
