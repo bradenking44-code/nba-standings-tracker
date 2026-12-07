@@ -749,3 +749,33 @@ date,item_id,item,source,conference,division,rank,wins,losses,win_pct,points_for
 2026-12-06,7,Denver Nuggets,espn,West,Northwest,12,11,9,0.55,114.2,115.2,-1.0,6.0,L3,11-9,4-4,6-5,5-5
 2026-12-06,8,Detroit Pistons,espn,East,Central,10,14,8,0.636,111.1,106.1,5.0,3.0,L1,14-8,6-5,8-3,6-4
 2026-12-06,9,Golden State Warriors,espn,West,Pacific,15,11,10,0.524,110.9,111.8,-0.9,6.5,L1,11-10,9-2,2-8,3-7
+2026-12-07,1,Atlanta Hawks,espn,East,Southeast,11,14,8,0.636,115.0,111.6,3.4,3.0,W1,14-8,6-4,8-4,7-3
+2026-12-07,10,Houston Rockets,espn,West,Southwest,2,18,5,0.783,118.4,109.1,9.3,0.5,W6,18-5,13-1,5-4,8-2
+2026-12-07,11,Indiana Pacers,espn,East,Central,22,8,14,0.364,112.2,114.9,-2.7,9.0,W2,8-14,3-6,5-7,4-6
+2026-12-07,12,LA Clippers,espn,West,Pacific,28,5,17,0.227,109.3,114.9,-5.6,13.0,L2,5-17,4-6,1-11,1-9
+2026-12-07,13,Los Angeles Lakers,espn,West,Pacific,3,18,5,0.783,117.3,111.7,5.6,0.5,W2,18-5,8-2,10-3,7-3
+2026-12-07,14,Miami Heat,espn,East,Southeast,7,14,7,0.667,118.9,117.5,1.4,2.5,W4,14-7,8-3,6-4,9-1
+2026-12-07,15,Milwaukee Bucks,espn,East,Central,29,5,19,0.208,110.2,119.7,-9.5,13.0,L1,5-19,4-9,1-10,4-6
+2026-12-07,16,Minnesota Timberwolves,espn,West,Northwest,4,18,6,0.75,115.6,106.3,9.3,1.0,W4,18-6,10-4,8-2,8-2
+2026-12-07,17,Brooklyn Nets,espn,East,Atlantic,25,6,15,0.286,110.5,118.1,-7.6,10.5,W1,6-15,1-7,5-8,3-7
+2026-12-07,18,New York Knicks,espn,East,Atlantic,16,12,11,0.522,109.5,106.5,3.0,5.5,L5,12-11,7-6,5-5,5-5
+2026-12-07,19,Orlando Magic,espn,East,Southeast,15,11,10,0.524,108.2,109.7,-1.5,5.5,W4,11-10,1-6,10-4,7-3
+2026-12-07,2,Boston Celtics,espn,East,Atlantic,8,15,8,0.652,111.3,103.0,8.3,2.5,W3,15-8,7-2,8-6,4-6
+2026-12-07,20,Philadelphia 76ers,espn,East,Atlantic,5,18,6,0.75,112.9,111.3,1.6,0.0,L1,18-6,10-3,8-3,7-3
+2026-12-07,21,Phoenix Suns,espn,West,Pacific,18,10,12,0.455,112.2,114.0,-1.8,8.0,L1,10-12,6-6,4-6,5-5
+2026-12-07,22,Portland Trail Blazers,espn,West,Northwest,9,15,8,0.652,114.8,109.3,5.5,3.5,L1,15-8,7-4,8-4,6-4
+2026-12-07,23,Sacramento Kings,espn,West,Pacific,30,2,19,0.095,106.2,119.2,-13.0,15.5,L5,2-19,1-12,1-7,1-9
+2026-12-07,24,San Antonio Spurs,espn,West,Southwest,1,19,5,0.792,117.8,107.4,10.4,0.0,W2,19-5,10-3,9-2,7-3
+2026-12-07,25,Oklahoma City Thunder,espn,West,Northwest,17,11,12,0.478,112.7,111.0,1.7,7.5,L2,11-12,6-4,5-8,3-7
+2026-12-07,26,Utah Jazz,espn,West,Northwest,26,6,18,0.25,109.5,114.8,-5.3,13.0,W1,6-18,3-10,3-8,5-5
+2026-12-07,27,Washington Wizards,espn,East,Southeast,23,8,15,0.348,110.1,116.3,-6.2,9.5,W1,8-15,3-7,5-8,4-6
+2026-12-07,28,Toronto Raptors,espn,East,Atlantic,20,8,13,0.381,112.4,111.5,0.9,8.5,L2,8-13,4-7,4-6,3-7
+2026-12-07,29,Memphis Grizzlies,espn,West,Southwest,6,16,8,0.667,115.8,108.5,7.3,3.0,W1,16-8,5-5,11-3,6-4
+2026-12-07,3,New Orleans Pelicans,espn,West,Southwest,24,7,16,0.304,114.2,120.8,-6.6,11.5,L1,7-16,4-9,3-7,3-7
+2026-12-07,30,Charlotte Hornets,espn,East,Southeast,27,5,15,0.25,102.2,110.3,-8.0,11.0,L1,5-15,4-7,1-8,2-8
+2026-12-07,4,Chicago Bulls,espn,East,Central,21,8,13,0.381,115.7,121.2,-5.5,8.5,L1,8-13,4-7,4-6,6-4
+2026-12-07,5,Cleveland Cavaliers,espn,East,Central,19,10,13,0.435,116.4,117.1,-0.7,7.5,L1,10-13,7-6,3-7,4-6
+2026-12-07,6,Dallas Mavericks,espn,West,Southwest,13,12,10,0.545,112.0,112.7,-0.7,6.0,L3,12-10,7-5,5-5,5-5
+2026-12-07,7,Denver Nuggets,espn,West,Northwest,12,11,9,0.55,114.2,115.2,-1.0,6.0,L3,11-9,4-4,6-5,5-5
+2026-12-07,8,Detroit Pistons,espn,East,Central,10,14,8,0.636,111.1,106.1,5.0,3.0,L1,14-8,6-5,8-3,6-4
+2026-12-07,9,Golden State Warriors,espn,West,Pacific,14,11,10,0.524,110.9,111.8,-0.9,6.5,L1,11-10,9-2,2-8,3-7
