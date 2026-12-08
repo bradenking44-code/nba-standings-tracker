@@ -1,10 +1,10 @@
-## NBA standings snapshot — 2026-12-07
+## NBA standings snapshot — 2026-12-08
 
 Daily standings are archived as one row per team. Changes are ranked by absolute change in win percentage in percentage points from the previous successful snapshot; ties use point-differential change, then team ID.
 
 **Teams captured:** 30
 
-Compared with **2026-12-06**:
+Compared with **2026-12-07**:
 
 **Appeared:** none
 **Disappeared:** none
@@ -13,10 +13,7 @@ Compared with **2026-12-06**:
 
 | Team | Previous record | Current record | Win% change (pp) | Previous point diff | Current point diff |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Utah Jazz | 5-18 | 6-18 | +3.30 | -6.7 | -5.3 |
-| Portland Trail Blazers | 15-7 | 15-8 | -3.00 | +6.4 | +5.5 |
-| Washington Wizards | 7-15 | 8-15 | +3.00 | -6.6 | -6.2 |
-| Orlando Magic | 10-10 | 11-10 | +2.40 | -2.2 | -1.5 |
-| New York Knicks | 12-10 | 12-11 | -2.30 | +3.3 | +3.0 |
+| Denver Nuggets | 11-9 | 12-9 | +2.10 | -1.0 | -0.4 |
+| Sacramento Kings | 2-19 | 2-20 | -0.40 | -13.0 | -13.0 |
 
-**Previous successful snapshot:** 2026-12-06
+**Previous successful snapshot:** 2026-12-07
