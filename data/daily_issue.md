@@ -1,10 +1,10 @@
-## NBA standings snapshot — 2026-12-17
+## NBA standings snapshot — 2026-12-18
 
 Daily standings are archived as one row per team. Changes are ranked by absolute change in win percentage in percentage points from the previous successful snapshot; ties use point-differential change, then team ID.
 
 **Teams captured:** 30
 
-Compared with **2026-12-16**:
+Compared with **2026-12-17**:
 
 **Appeared:** none
 **Disappeared:** none
@@ -13,10 +13,10 @@ Compared with **2026-12-16**:
 
 | Team | Previous record | Current record | Win% change (pp) | Previous point diff | Current point diff |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Charlotte Hornets | 7-17 | 8-17 | +2.80 | -6.8 | -5.5 |
-| Detroit Pistons | 15-10 | 15-11 | -2.30 | +4.4 | +3.8 |
-| Portland Trail Blazers | 15-10 | 15-11 | -2.30 | +3.4 | +2.9 |
-| Indiana Pacers | 10-15 | 11-15 | +2.30 | -0.8 | +0.1 |
-| Golden State Warriors | 14-11 | 14-12 | -2.20 | +0.4 | -0.4 |
+| Minnesota Timberwolves | 20-7 | 20-8 | -2.70 | +8.8 | +8.3 |
+| Miami Heat | 17-8 | 17-9 | -2.60 | +2.5 | +2.2 |
+| Chicago Bulls | 10-15 | 11-15 | +2.30 | -5.4 | -3.9 |
+| Oklahoma City Thunder | 13-12 | 14-12 | +1.80 | +2.5 | +2.9 |
+| New York Knicks | 14-12 | 15-12 | +1.80 | +3.0 | +3.0 |
 
-**Previous successful snapshot:** 2026-12-16
+**Previous successful snapshot:** 2026-12-17
